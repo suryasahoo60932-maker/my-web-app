@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Door Lock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Smart Door Lock</h1>
+
+  <div class="login-box">
+    <input type="text" id="username" placeholder="Username"><br>
+    <input type="password" id="pin" placeholder="PIN"><br>
+    <button onclick="login()">Unlock</button>
+    <p id="message"></p>
+    <div class="door-container">
+      <div class="door" id="door"></div>
+    </div>
+  </div>
+
+  <audio id="unlockSound" src="sounds/unlock.mp3"></audio>
+  <audio id="errorSound" src="sounds/error.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
